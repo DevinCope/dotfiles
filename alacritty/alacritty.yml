@@ -1,0 +1,27 @@
+#=== Alacritty ===
+window:
+    dimensions:
+      columns: 100
+      lines: 30
+    padding:
+      x: 8
+      y: 8
+    dynamic_title: true
+    decorations: true
+
+  font:
+    normal:
+      family: "Fira Code"
+      style: "Regular"
+    size: 12.0
+
+  colors:
+    primary:
+      nackground: '0x1e1e2e'
+      foreground: '0xcdd6f4'
+
+  cursor:
+    style: True
+
+  scrolling: 
+    history: 10000 
